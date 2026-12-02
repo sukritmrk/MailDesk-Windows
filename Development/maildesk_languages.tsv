@@ -1,0 +1,78 @@
+th|en|ja|zh-CN|ko|vi|id|es|fr|de
+ตั้งค่า|Settings|設定|设置|설정|Cài đặt|Pengaturan|Ajustes|Paramètres|Einstellungen
+ภาษา|Language|言語|语言|언어|Ngôn ngữ|Bahasa|Idioma|Langue|Sprache
+เกี่ยวกับ MailDesk|About MailDesk|MailDesk について|关于 MailDesk|MailDesk 정보|Giới thiệu MailDesk|Tentang MailDesk|Acerca de MailDesk|À propos de MailDesk|Über MailDesk
+ตั้งค่า API บอต|Bot API settings|ボット API 設定|机器人 API 设置|봇 API 설정|Cài đặt API bot|Pengaturan API bot|Ajustes de la API del bot|Paramètres de l’API du bot|Bot-API-Einstellungen
+พอร์ต API ในเครื่อง|Local API port|ローカル API ポート|本地 API 端口|로컬 API 포트|Cổng API cục bộ|Port API lokal|Puerto local de la API|Port local de l’API|Lokaler API-Port
+ปิด API บอตก่อนเปลี่ยนพอร์ต|Stop the bot API before changing its port.|ポートを変更する前にボット API を停止してください。|更改端口前请停止机器人 API。|포트를 바꾸기 전에 봇 API를 중지하세요.|Dừng API bot trước khi đổi cổng.|Hentikan API bot sebelum mengganti port.|Detén la API del bot antes de cambiar el puerto.|Arrêtez l’API du bot avant de modifier le port.|Stoppen Sie die Bot-API, bevor Sie den Port ändern.
+เปิด MailDesk ใหม่เพื่อใช้ภาษาที่เลือก|Reopen MailDesk to use the selected language.|選択した言語を使うには MailDesk を再起動してください。|重新打开 MailDesk 以使用所选语言。|선택한 언어를 사용하려면 MailDesk를 다시 여세요.|Mở lại MailDesk để dùng ngôn ngữ đã chọn.|Buka kembali MailDesk untuk memakai bahasa yang dipilih.|Vuelve a abrir MailDesk para usar el idioma elegido.|Rouvrez MailDesk pour utiliser la langue choisie.|Öffnen Sie MailDesk erneut, um die ausgewählte Sprache zu verwenden.
+บันทึกการตั้งค่าไม่ได้|Could not save settings|設定を保存できません|无法保存设置|설정을 저장할 수 없음|Không thể lưu cài đặt|Pengaturan tidak dapat disimpan|No se pudieron guardar los ajustes|Impossible d’enregistrer les paramètres|Einstellungen konnten nicht gespeichert werden
+เวอร์ชัน|Version|バージョン|版本|버전|Phiên bản|Versi|Versión|Version|Version
+ส่งอีเมลจากตาราง Excel หรือ CSV และรับคิวจากบอตในเครื่อง|Send mail from Excel or CSV and queue jobs from a local bot.|Excel や CSV からメールを送信し、ローカルボットのジョブをキューに追加できます。|从 Excel 或 CSV 发送邮件，并接收本地机器人的队列任务。|Excel 또는 CSV로 메일을 보내고 로컬 봇의 작업을 대기열에 추가합니다.|Gửi thư từ Excel hoặc CSV và xếp hàng công việc của bot cục bộ.|Kirim email dari Excel atau CSV dan antrekan tugas bot lokal.|Envía correos desde Excel o CSV y pon en cola tareas de un bot local.|Envoyez des e-mails depuis Excel ou CSV et mettez en file les tâches d’un bot local.|Senden Sie E-Mails aus Excel oder CSV und nehmen Sie Aufträge eines lokalen Bots in die Warteschlange auf.
+ส่งอีเมลจาก Excel|Send email from Excel|Excel からメール送信|从 Excel 发送邮件|Excel에서 이메일 보내기|Gửi email từ Excel|Kirim email dari Excel|Enviar correos desde Excel|Envoyer des e-mails depuis Excel|E-Mails aus Excel senden
+ตั้งค่าอีเมลผู้ส่ง|Sender settings|送信者設定|发件人设置|보내는 사람 설정|Cài đặt người gửi|Pengaturan pengirim|Ajustes del remitente|Paramètres de l’expéditeur|Absendereinstellungen
+ลากไฟล์ Excel มาวางที่นี่|Drop an Excel file here|Excel ファイルをここにドロップ|将 Excel 文件拖到此处|Excel 파일을 여기에 놓으세요|Thả tệp Excel vào đây|Jatuhkan file Excel di sini|Suelta un archivo de Excel aquí|Déposez un fichier Excel ici|Excel-Datei hier ablegen
+เปิดไฟล์รายการส่งของคุณ (.xlsx หรือ .csv)|Open a mailing list (.xlsx or .csv)|送信リストを開く（.xlsx または .csv）|打开发送列表（.xlsx 或 .csv）|발송 목록 열기(.xlsx 또는 .csv)|Mở danh sách gửi (.xlsx hoặc .csv)|Buka daftar kirim (.xlsx atau .csv)|Abre una lista de envío (.xlsx o .csv)|Ouvrez une liste d’envoi (.xlsx ou .csv)|Versandliste öffnen (.xlsx oder .csv)
+เลือกไฟล์ Excel|Choose Excel file|Excel ファイルを選択|选择 Excel 文件|Excel 파일 선택|Chọn tệp Excel|Pilih file Excel|Elegir archivo de Excel|Choisir un fichier Excel|Excel-Datei auswählen
+เปิดไฟล์ Excel|Open Excel file|Excel ファイルを開く|打开 Excel 文件|Excel 파일 열기|Mở tệp Excel|Buka file Excel|Abrir archivo de Excel|Ouvrir un fichier Excel|Excel-Datei öffnen
+ดูรูปแบบ Excel|View Excel format|Excel 形式を表示|查看 Excel 格式|Excel 형식 보기|Xem định dạng Excel|Lihat format Excel|Ver formato de Excel|Voir le format Excel|Excel-Format anzeigen
+เปลี่ยนไฟล์|Change file|ファイルを変更|更换文件|파일 변경|Đổi tệp|Ganti file|Cambiar archivo|Changer de fichier|Datei wechseln
+อ่านใหม่|Reload|再読み込み|重新加载|다시 불러오기|Tải lại|Muat ulang|Volver a cargar|Recharger|Neu laden
+รายการทั้งหมด|All items|すべての項目|所有项目|전체 항목|Tất cả mục|Semua item|Todos los elementos|Tous les éléments|Alle Einträge
+พร้อมส่ง|Ready to send|送信可能|待发送|발송 준비 완료|Sẵn sàng gửi|Siap dikirim|Listos para enviar|Prêts à envoyer|Versandbereit
+ต้องตรวจสอบ|Needs review|要確認|需要检查|검토 필요|Cần kiểm tra|Perlu ditinjau|Requieren revisión|À vérifier|Prüfung nötig
+ระบบอีเมลรับแล้ว|Accepted by provider|メールサービスが受理|邮件服务已接受|메일 서비스 접수 완료|Máy chủ đã chấp nhận|Diterima penyedia|Aceptados por el proveedor|Acceptés par le fournisseur|Vom Anbieter angenommen
+ตรวจอีเมลก่อนส่ง|Review email before sending|送信前にメールを確認|发送前检查邮件|발송 전 이메일 확인|Kiểm tra thư trước khi gửi|Tinjau email sebelum dikirim|Revisar correo antes de enviar|Vérifier l’e-mail avant envoi|E-Mail vor Versand prüfen
+เปิด PDF แนบ|Open attached PDF|添付 PDF を開く|打开 PDF 附件|첨부 PDF 열기|Mở PDF đính kèm|Buka PDF terlampir|Abrir PDF adjunto|Ouvrir le PDF joint|Angehängte PDF öffnen
+หยุดหลังฉบับนี้|Stop after this email|このメールの後で停止|发送此邮件后停止|이 이메일 전송 후 중지|Dừng sau thư này|Berhenti setelah email ini|Detener tras este correo|Arrêter après cet e-mail|Nach dieser E-Mail anhalten
+บันทึกผล CSV|Save results as CSV|結果を CSV で保存|保存 CSV 结果|결과를 CSV로 저장|Lưu kết quả dưới dạng CSV|Simpan hasil sebagai CSV|Guardar resultados en CSV|Enregistrer les résultats en CSV|Ergebnisse als CSV speichern
+ส่งอีเมล|Send email|メールを送信|发送邮件|이메일 보내기|Gửi email|Kirim email|Enviar correo|Envoyer l’e-mail|E-Mail senden
+ส่ง {count} ฉบับ|Send {count} email(s)|{count} 通送信|发送 {count} 封邮件|이메일 {count}개 보내기|Gửi {count} email|Kirim {count} email|Enviar {count} correos|Envoyer {count} e-mails|{count} E-Mails senden
+ส่งต่อ|Resume sending|送信を再開|继续发送|보내기 재개|Tiếp tục gửi|Lanjutkan pengiriman|Reanudar envío|Reprendre l’envoi|Versand fortsetzen
+ดูคิวส่ง|View send queue|送信キューを表示|查看发送队列|발송 대기열 보기|Xem hàng đợi gửi|Lihat antrean kirim|Ver cola de envío|Voir la file d’envoi|Versandwarteschlange anzeigen
+API บอต|Bot API|ボット API|机器人 API|봇 API|API bot|API bot|API del bot|API du bot|Bot-API
+พัก API บอต|Pause bot API|ボット API を一時停止|暂停机器人 API|봇 API 일시 중지|Tạm dừng API bot|Jeda API bot|Pausar API del bot|Mettre en pause l’API du bot|Bot-API pausieren
+ยกเลิก|Cancel|キャンセル|取消|취소|Hủy|Batal|Cancelar|Annuler|Abbrechen
+ปิด|Close|閉じる|关闭|닫기|Đóng|Tutup|Cerrar|Fermer|Schließen
+ยืนยันส่งอีเมล|Confirm sending|送信を確認|确认发送|발송 확인|Xác nhận gửi|Konfirmasi pengiriman|Confirmar envío|Confirmer l’envoi|Versand bestätigen
+ตรวจผู้รับและยืนยันการส่ง|Review recipients and confirm sending|宛先を確認して送信|检查收件人并确认发送|받는 사람을 확인하고 발송|Kiểm tra người nhận và xác nhận gửi|Tinjau penerima dan konfirmasi pengiriman|Revisar destinatarios y confirmar el envío|Vérifier les destinataires et confirmer l’envoi|Empfänger prüfen und Versand bestätigen
+ผลการส่ง|Delivery results|送信結果|发送结果|발송 결과|Kết quả gửi|Hasil pengiriman|Resultados del envío|Résultats de l’envoi|Versandergebnisse
+คัดลอกหัวคอลัมน์|Copy column headers|列見出しをコピー|复制列标题|열 머리글 복사|Sao chép tiêu đề cột|Salin judul kolom|Copiar encabezados|Copier les en-têtes|Spaltenüberschriften kopieren
+เชื่อมบัญชี Google ด้วย OAuth Client JSON|Connect Google with OAuth client JSON|OAuth クライアント JSON で Google に接続|使用 OAuth 客户端 JSON 连接 Google|OAuth 클라이언트 JSON으로 Google 연결|Kết nối Google bằng JSON OAuth client|Hubungkan Google dengan JSON klien OAuth|Conectar Google con JSON de cliente OAuth|Connecter Google avec le JSON client OAuth|Google mit OAuth-Client-JSON verbinden
+ตั้งค่า SMTP|SMTP settings|SMTP 設定|SMTP 设置|SMTP 설정|Cài đặt SMTP|Pengaturan SMTP|Ajustes SMTP|Paramètres SMTP|SMTP-Einstellungen
+ยกเลิกการเชื่อมในแอป|Disconnect account|アカウントの接続を解除|断开账户连接|계정 연결 해제|Ngắt kết nối tài khoản|Putuskan akun|Desconectar cuenta|Déconnecter le compte|Konto trennen
+เพิ่มอีเมล|Add email|メールを追加|添加邮件|이메일 추가|Thêm email|Tambah email|Añadir correo|Ajouter un e-mail|E-Mail hinzufügen
+หัวข้อ|Subject|件名|主题|제목|Tiêu đề|Subjek|Asunto|Objet|Betreff
+เนื้อหา|Message|本文|正文|본문|Nội dung|Isi pesan|Mensaje|Message|Nachricht
+อีเมลผู้รับ|Recipient|宛先|收件人|받는 사람|Người nhận|Penerima|Destinatario|Destinataire|Empfänger
+ไฟล์ PDF|PDF file|PDF ファイル|PDF 文件|PDF 파일|Tệp PDF|File PDF|Archivo PDF|Fichier PDF|PDF-Datei
+ลิงก์|Link|リンク|链接|링크|Liên kết|Tautan|Enlace|Lien|Link
+เปิดงาน|Open job file|作業ファイルを開く|打开任务文件|작업 파일 열기|Mở tệp công việc|Buka berkas tugas|Abrir archivo de trabajo|Ouvrir un fichier de travail|Arbeitsdatei öffnen
+เปิดงานล่าสุด|Open recent work|前回の作業を開く|打开最近的任务|최근 작업 열기|Mở công việc gần nhất|Buka tugas terakhir|Abrir trabajo reciente|Ouvrir le travail récent|Letzte Arbeit öffnen
+บันทึก|Save|保存|保存|저장|Lưu|Simpan|Guardar|Enregistrer|Speichern
+บันทึกเป็น|Save as|名前を付けて保存|另存为|다른 이름으로 저장|Lưu thành|Simpan sebagai|Guardar como|Enregistrer sous|Speichern unter
+＋ เพิ่มอีเมลเอง|＋ Add email manually|＋ メールを手動で追加|＋ 手动添加邮件|＋ 이메일 직접 추가|＋ Thêm thư thủ công|＋ Tambah email manual|＋ Añadir correo manualmente|＋ Ajouter un e-mail manuellement|＋ E-Mail manuell hinzufügen
+เลือก|Select|選択|选择|선택|Chọn|Pilih|Seleccionar|Sélectionner|Auswählen
+เลือกทั้งหมด|Select all|すべて選択|全选|모두 선택|Chọn tất cả|Pilih semua|Seleccionar todo|Tout sélectionner|Alle auswählen
+ลบฉบับนี้|Remove this email|このメールを削除|移除此邮件|이 이메일 제거|Xóa thư này|Hapus email ini|Quitar este correo|Retirer cet e-mail|Diese E-Mail entfernen
+ลบที่ติ๊ก|Remove selected|選択項目を削除|移除所选邮件|선택 항목 제거|Xóa các thư đã chọn|Hapus pilihan|Quitar selección|Retirer la sélection|Auswahl entfernen
+ลบทั้งหมด|Remove all|すべて削除|全部移除|모두 제거|Xóa tất cả|Hapus semua|Quitar todo|Tout retirer|Alle entfernen
+ตรวจและแก้ไขอีเมล|Review and edit email|メールを確認・編集|检查并编辑邮件|이메일 검토 및 편집|Kiểm tra và sửa thư|Tinjau dan edit email|Revisar y editar correo|Vérifier et modifier l’e-mail|E-Mail prüfen und bearbeiten
+บันทึกการแก้ไข|Save changes|変更を保存|保存更改|변경 사항 저장|Lưu thay đổi|Simpan perubahan|Guardar cambios|Enregistrer les modifications|Änderungen speichern
+ดูตัวอย่าง|Preview|プレビュー|预览|미리 보기|Xem trước|Pratinjau|Vista previa|Aperçu|Vorschau
+ชีต|Sheet|シート|工作表|시트|Trang tính|Lembar|Hoja|Feuille|Tabellenblatt
+แถวหัวตาราง|Header row|見出し行|标题行|머리글 행|Hàng tiêu đề|Baris judul|Fila de encabezados|Ligne d’en-tête|Kopfzeile
+ใช้แถวนี้|Use this row|この行を使用|使用此行|이 행 사용|Dùng hàng này|Gunakan baris ini|Usar esta fila|Utiliser cette ligne|Diese Zeile verwenden
+หัวข้อร่วม|Shared subject|共通件名|共用主题|공통 제목|Tiêu đề chung|Subjek bersama|Asunto común|Objet commun|Gemeinsamer Betreff
+ข้อความร่วม|Shared message|共通本文|共用正文|공통 본문|Nội dung chung|Pesan bersama|Mensaje común|Message commun|Gemeinsame Nachricht
+เลือก PDF|Choose PDF|PDF を選択|选择 PDF|PDF 선택|Chọn PDF|Pilih PDF|Elegir PDF|Choisir un PDF|PDF auswählen
+ล้าง|Clear|クリア|清除|지우기|Xóa|Kosongkan|Borrar|Effacer|Leeren
+นำเข้าและตรวจรายการ|Import and review|読み込んで確認|导入并检查|가져오기 및 검토|Nhập và kiểm tra|Impor dan tinjau|Importar y revisar|Importer et vérifier|Importieren und prüfen
+เพิ่มเข้ารายการ|Add to list|リストに追加|添加到列表|목록에 추가|Thêm vào danh sách|Tambah ke daftar|Añadir a la lista|Ajouter à la liste|Zur Liste hinzufügen
+ช่องทางส่งอีเมล|Delivery method|送信方法|发送方式|발송 방식|Phương thức gửi|Metode pengiriman|Método de envío|Mode d’envoi|Versandmethode
+เชื่อม Gmail ก่อนเปิด API บอต|Connect Gmail before enabling the bot API.|ボット API を有効にする前に Gmail に接続してください。|启用机器人 API 前请连接 Gmail。|봇 API를 켜기 전에 Gmail에 연결하세요.|Kết nối Gmail trước khi bật API bot.|Hubungkan Gmail sebelum mengaktifkan API bot.|Conecta Gmail antes de activar la API del bot.|Connectez Gmail avant d’activer l’API du bot.|Verbinden Sie Gmail, bevor Sie die Bot-API aktivieren.
+เปิด API บอตแล้ว|Bot API enabled|ボット API を有効にしました|机器人 API 已启用|봇 API 사용 중|Đã bật API bot|API bot aktif|API del bot activada|API du bot activée|Bot-API aktiviert
+คัดลอก Bearer token สำหรับรอบนี้แล้ว|The session’s bearer token was copied.|セッションのベアラートークンをコピーしました。|已复制本次会话的 Bearer 令牌。|이 세션의 Bearer 토큰을 복사했습니다.|Đã sao chép mã Bearer của phiên này.|Token Bearer sesi ini telah disalin.|Se copió el token Bearer de esta sesión.|Le jeton Bearer de la session a été copié.|Das Bearer-Token dieser Sitzung wurde kopiert.
+พัก API และการส่งอัตโนมัติหรือไม่?|Pause the API and automatic sending?|API と自動送信を一時停止しますか？|暂停 API 和自动发送吗？|API와 자동 발송을 일시 중지할까요?|Tạm dừng API và gửi tự động?|Jeda API dan pengiriman otomatis?|¿Pausar la API y el envío automático?|Mettre en pause l’API et l’envoi automatique ?|API und automatischen Versand pausieren?
+กำลังส่งอีเมลจากบอต…|Sending bot email…|ボットのメールを送信中…|正在发送机器人邮件…|봇 이메일 보내는 중…|Đang gửi thư từ bot…|Mengirim email bot…|Enviando correo del bot…|Envoi d’un e-mail du bot…|Bot-E-Mail wird gesendet…
+บัญชี|Account|アカウント|账户|계정|Tài khoản|Akun|Cuenta|Compte|Konto
