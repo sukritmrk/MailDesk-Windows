@@ -2,6 +2,9 @@
 
 [Thai version](#%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%A2)
 
+[![Download for Windows](https://img.shields.io/badge/Download-Windows-2563eb?style=for-the-badge)](https://github.com/sukritmrk/MailDesk-Windows/releases/download/v1.0/MailDesk.exe)
+[![Download Linux Worker](https://img.shields.io/badge/Download-Linux_Worker-15803d?style=for-the-badge)](https://github.com/sukritmrk/MailDesk-Windows/releases/download/v1.0/MailDesk-Linux-Worker.zip)
+
 MailDesk Flexible v1.0 is a Windows desktop app for sending individual emails from a spreadsheet. Each row can have its own recipient, subject, message, PDF attachment and optional link. Preview the batch before sending it through Gmail or SMTP, then export the results as CSV.
 
 ## Quick start
@@ -63,6 +66,10 @@ $job = @{ id = 'test-001'; to = 'YOUR_EMAIL'; subject = 'Test'; body = 'Hello' }
 Invoke-RestMethod http://127.0.0.1:8765/v1/jobs -Method Post -Headers $headers -ContentType 'application/json' -Body ($job | ConvertTo-Json)
 Invoke-RestMethod http://127.0.0.1:8765/v1/jobs/test-001 -Headers $headers
 ```
+
+## Headless worker for Linux
+
+Run the bot API and Gmail queue on Linux without a desktop session. Setup, authentication, and background-service instructions are in the [Linux worker guide](Linux/README.md).
 
 ## Development
 
@@ -128,6 +135,10 @@ MailDesk Flexible v1.0 เป็นโปรแกรม Windows สำหรั
 - งานใหม่ได้ HTTP `202` ส่งรหัสและเนื้อหาเดิมซ้ำจะได้สถานะของงานเดิม ถ้าใช้รหัสเดิมกับเนื้อหาที่เปลี่ยนจะได้ `409`
 - เมื่อ Gmail ตอบ HTTP `429` คิวจะพักและลองใหม่ตาม `Retry-After` หรือเพิ่มเวลารอทีละขั้น ค่า `retry_at` เป็นเวลาแบบ Unix หากสถานะเป็น `check_history` ให้ตรวจประวัติการส่งก่อนส่งงานด้วยรหัสใหม่
 - ปุ่ม **ส่ง** ยังใช้ขั้นตอนยืนยันเดิม กด **พัก API บอต** เพื่อหยุดรับงานใหม่และพักการส่งอัตโนมัติ
+
+### ตัวรับงานบน Linux
+
+ใช้ API บอตและคิว Gmail บน Linux ได้โดยไม่ต้องเปิดหน้าต่าง ดูวิธีเชื่อม Gmail ตั้งค่า API และรันเบื้องหลังใน [คู่มือ Linux](Linux/README.md#ภาษาไทย)
 
 ### สำหรับนักพัฒนา
 
