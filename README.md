@@ -1,13 +1,13 @@
 # MailDesk for Windows
 
-[ภาษาไทย](#ภาษาไทย)
+[Thai version](#%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%A2)
 
 MailDesk Flexible v1.0 is a Windows desktop app for sending individual emails from a spreadsheet. Each row can have its own recipient, subject, message, PDF attachment and optional link. Preview the batch before sending it through Gmail or SMTP, then export the results as CSV.
 
 ## Quick start
 
 1. On 64-bit Windows, open `MailDesk.exe`. If you received a ZIP, extract it first.
-2. Drop an Excel or CSV file into MailDesk, or use the file picker. To start from a template, open **ดูรูปแบบ Excel** (View Excel format) and copy the column headers into cell A1.
+2. Drop an Excel or CSV file into MailDesk, or use the file picker. To start from a template, open **View Excel format** and copy the column headers into cell A1.
 3. Review each recipient, message, link and PDF. Configure the sender account, then confirm the sender and message count in the send dialog.
 4. For a first test, use one row addressed to yourself and attach a sample PDF.
 
@@ -30,7 +30,7 @@ Use an `.xlsx` workbook or a UTF-8 `.csv` file. The table below uses English lab
 | PDF attachment | One PDF per message, up to 18 MB. Your mail provider may impose a lower limit. |
 | Link | An optional HTTP or HTTPS link the recipient can access. |
 
-Keep attachments and text files next to the spreadsheet or in a subfolder, for example `pdf/001.pdf`. MailDesk asks you to review identical PDFs assigned to different recipients. Use plain values in send fields. MailDesk reads the `รายการส่ง` sheet first, falling back to the first sheet. Hidden and filtered rows with data can still be imported. Remove unwanted rows from the copy you plan to send and reload the file after edits.
+Keep attachments and text files next to the spreadsheet or in a subfolder, for example `pdf/001.pdf`. MailDesk asks you to review identical PDFs assigned to different recipients. Use plain values in send fields. Put the mailing list on the first sheet, or select the desired sheet during import. Hidden and filtered rows with data can still be imported. Remove unwanted rows from the copy you plan to send and reload the file after edits.
 
 ## Connect a sender
 
@@ -47,13 +47,13 @@ The duplicate check uses the sender account and record ID in a local SQLite data
 
 ## Send from a bot
 
-Connect Gmail and select **API บอต**. MailDesk starts a local API on `127.0.0.1:8765` by default and copies the session’s bearer token to the clipboard. Run the bot on the same Windows machine. Keep MailDesk open and connected to the same Gmail account. After a restart, reconnect Gmail, enable the API again, and give the bot the new token. Pending jobs remain on disk and resume for the original sender.
+Connect Gmail and select **Bot API**. MailDesk starts a local API on `127.0.0.1:8765` by default and copies the session’s bearer token to the clipboard. Run the bot on the same Windows machine. Keep MailDesk open and connected to the same Gmail account. After a restart, reconnect Gmail, enable the API again, and give the bot the new token. Pending jobs remain on disk and resume for the original sender.
 
 - `POST /v1/jobs` queues one email. Send JSON with string fields `id`, `to`, `subject`, `body`, and an optional `url`. Attach PDFs through the manual workflow.
 - `GET /v1/jobs/{id}` returns the status. Both endpoints require the header `Authorization: Bearer <token>`.
 - The first submission returns HTTP `202`. Reusing the same ID and content returns the existing status. Reusing that ID with different content returns `409`.
 - Gmail HTTP `429` pauses the queue. MailDesk retries at the time given by `Retry-After` or after an increasing delay. `retry_at` is a Unix timestamp. If the status is `check_history`, check the provider’s send history before submitting a new job.
-- Select **พัก API บอต** to stop taking new jobs and pause automatic sending. The manual Send button still asks for confirmation.
+- Select **Pause bot API** to stop taking new jobs and pause automatic sending. The manual Send button still asks for confirmation.
 
 The following example assumes the bot’s token is in `MAILDESK_BOT_TOKEN`. Replace `YOUR_EMAIL` with your test recipient.
 
