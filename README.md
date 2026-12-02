@@ -19,16 +19,16 @@ Use **Settings → Bot API settings** to change the local API port. Pause the AP
 
 ## Prepare the spreadsheet
 
-Use an `.xlsx` workbook or a UTF-8 `.csv` file. The template in the app supplies the expected Thai column names.
+Use an `.xlsx` workbook or a UTF-8 `.csv` file. The table below uses English labels. If you use the app’s built-in template, keep its original headers.
 
 | Column | What to enter |
 | --- | --- |
-| รหัสรายการ | A unique record ID for the sender account. Keep it when correcting or retrying the same item. |
-| อีเมลผู้รับ | The recipient’s email address. |
-| หัวข้อ | The email subject. |
-| ข้อความ / ไฟล์ข้อความ | Enter the message directly or provide a path to a UTF-8 `.txt` file. |
-| ไฟล์ PDF | One PDF per message, up to 18 MB. Your mail provider may impose a lower limit. |
-| ลิงก์ | An optional HTTP or HTTPS link the recipient can access. |
+| Record ID | A unique record ID for the sender account. Keep it when correcting or retrying the same item. |
+| Recipient email | The recipient’s email address. |
+| Subject | The email subject. |
+| Message / Message file | Enter the message directly or provide a path to a UTF-8 `.txt` file. |
+| PDF attachment | One PDF per message, up to 18 MB. Your mail provider may impose a lower limit. |
+| Link | An optional HTTP or HTTPS link the recipient can access. |
 
 Keep attachments and text files next to the spreadsheet or in a subfolder, for example `pdf/001.pdf`. MailDesk asks you to review identical PDFs assigned to different recipients. Use plain values in send fields. MailDesk reads the `รายการส่ง` sheet first, falling back to the first sheet. Hidden and filtered rows with data can still be imported. Remove unwanted rows from the copy you plan to send and reload the file after edits.
 
